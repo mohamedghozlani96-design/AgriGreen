@@ -1,0 +1,59 @@
+﻿<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AgriGreen — Plateforme de gestion agricole durable en Tunisie">
+<title>Valorisation des résidus — AgriGreen</title>
+<link rel="icon" href="../public/img/01_logo_agrigreen.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../public/css/agrigreen.css">
+</head><body>
+<div class="spinner-overlay" id="spinner">
+  <div style="text-align:center">
+    <img src="../public/img/01_logo_agrigreen.png" alt="AgriGreen" style="width:64px;height:64px;margin-bottom:16px;animation:float 2s ease-in-out infinite">
+    <div class="spinner-ring"></div>
+  </div>
+</div>
+<script>window.addEventListener('load',()=>{const s=document.getElementById('spinner');if(s){s.classList.add('hide');setTimeout(()=>s.remove(),600)}});</script>
+<header class="site-header">
+  <a class="brand" href="accueil.html" aria-label="AgriGreen - Accueil">
+    <img src="../public/img/01_logo_agrigreen.png" alt="Logo AgriGreen">
+    <span>
+      <span class="brand-title">Agri<span>Green</span></span>
+      <span class="brand-sub" style="display:block">Agriculture durable en Tunisie</span>
+    </span>
+  </a>
+  <button class="mobile-menu" type="button" aria-label="Afficher le menu">☰ Menu</button>
+  <nav class="top-nav" aria-label="Navigation principale">
+        <a class="" href="accueil.html">⌂ Accueil</a>
+        <a class="" href="parcelles.html">▦ Parcelles</a>
+        <a class="" href="irrigation.html">💧 Irrigation</a>
+        <a class="active" href="residus.html">♻ Résidus</a>
+        <a class="" href="conseils.html">☘ Conseils</a>
+        <a class="" href="equipements.html">⚙ Équipements</a>
+        <a class="" href="depenses.html">◉ Dépenses</a>
+      </nav>
+  <a class="login-pill" href="#" data-demo>♟ Se connecter</a>
+</header>
+ <div class="app-layout"><aside class="app-sidebar" aria-label="Navigation du module">
+<div class="sidebar-head"><span class="orb">🌱</span><strong>Valorisation des résidus</strong></div>
+<nav class="side-nav">
+<a href="parcelles.html" class=""><span class="nav-icon">▦</span>Mes parcelles</a><a href="cultures.html" class=""><span class="nav-icon">☘</span>Mes cultures</a><a href="irrigation.html" class=""><span class="nav-icon">💧</span>Irrigation</a><a href="residus.html" class="active"><span class="nav-icon">♻</span>Résidus agricoles</a><a href="conseils.html" class=""><span class="nav-icon">✿</span>Conseils écologiques</a><a href="equipements.html" class=""><span class="nav-icon">⚙</span>Équipements</a><a href="depenses.html" class=""><span class="nav-icon">◉</span>Dépenses</a><a href="archives.html" class=""><span class="nav-icon">▣</span>Archives</a><a href="statistiques.html" class=""><span class="nav-icon">▥</span>Statistiques</a></nav></aside>
+<main class="app-main" id="contenu"><section class="hero" data-hero="residus"><div class="eyebrow">Accueil › Résidus</div><h1>Valorisation des résidus agricoles</h1><p>Proposez des résidus disponibles et échangez avec d'autres agriculteurs.</p></section>
+<section class="sheet"><div class="section-heading"><div><h2 class="section-title">Annonces de résidus agricoles</h2><p class="subtitle">Publication, consultation et demandes.</p></div><button class="primary-btn" data-demo>＋ Publier une annonce</button></div><div class="three-grid"><div class="mini-item"><div class="card-thumb-wrap"><img class="card-thumb" src="../public/img/11_recyclage.png" alt="Résidus de taille d’olivier"></div><div class="mini-icon">♻</div><h3>Résidus de taille d’olivier</h3><div class="card-tags"><span class="tag">Feuilles et branches</span><span class="tag">Ariana</span></div><p><strong>350 kg</strong> disponibles</p><div class="form-foot"><button class="outline-btn" data-demo>Envoyer une demande</button></div></div><div class="mini-item"><div class="card-thumb-wrap"><img class="card-thumb" src="../public/img/04_recyclage.png" alt="Paille de blé disponible"></div><div class="mini-icon">♻</div><h3>Paille de blé disponible</h3><div class="card-tags"><span class="tag">Paille</span><span class="tag">Bizerte</span></div><p><strong>800 kg</strong> disponibles</p><div class="form-foot"><button class="outline-btn" data-demo>Envoyer une demande</button></div></div><div class="mini-item"><div class="card-thumb-wrap"><img class="card-thumb" src="../public/img/13_feuille_verte.png" alt="Résidus de tomates"></div><div class="mini-icon">♻</div><h3>Résidus de tomates</h3><div class="card-tags"><span class="tag">Végétaux</span><span class="tag">Manouba</span></div><p><strong>200 kg</strong> disponibles</p><div class="form-foot"><button class="outline-btn" data-demo>Envoyer une demande</button></div></div></div></section>
+<div class="two-grid"><section class="sheet"><h2 class="section-title">Demandes envoyées</h2><p class="text-secondary small">Suivez vos demandes auprès des autres agriculteurs.</p><div class="mini-item">Paille de blé · 100 kg <span class="status warning">En attente</span><div class="form-foot"><button class="ghost-btn" data-demo>Annuler ma demande</button></div></div></section><section class="sheet"><h2 class="section-title">Demandes reçues</h2><p class="text-secondary small">Acceptez ou refusez les demandes sur vos annonces.</p><div class="mini-item">Feuilles d'olivier · demande de 50 kg <span class="status warning">En attente</span><div class="form-foot"><button class="outline-btn" data-demo>Accepter</button><button class="danger-btn" data-demo>Refuser</button></div></div></section></div>
+</main></div>
+<footer class="site-footer">
+  <div style="display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap">
+    <img src="../public/img/01_logo_agrigreen.png" alt="AgriGreen" style="width:24px;height:24px;opacity:.6">
+    <span>© 2026 AgriGreen — Prototype pédagogique Technologies Web 2A.</span>
+    <span style="color:#b0c5b8">·</span>
+    <span>Les données affichées sont des exemples.</span>
+    <a href="#">↑ Retour en haut</a>
+    <span style="color:#b0c5b8">·</span>
+    <a href="admin.html">Back Office (démo)</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Confirmation de suppression"><div class="modal"><h3 style="color:#b02020">⚠ Confirmer la suppression</h3><p>Supprimer définitivement « <strong id="modal-target">cet élément</strong> » ? Cette action ne pourra pas être annulée.</p><div class="modal-actions"><button class="ghost-btn" data-modal-close>Annuler</button><button class="danger-btn" id="modal-confirm">Supprimer</button></div></div></div>
+<script src="../public/js/app.js" defer></script>
+</body></html>
+

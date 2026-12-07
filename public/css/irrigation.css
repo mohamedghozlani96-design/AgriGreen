@@ -1,0 +1,662 @@
+/* Styles dédiés au module Irrigation — harmonisés avec la palette et la typographie d'AgriGreen (espace-stitch.css). */
+.irr-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Bannière Hero avec photographie d'irrigation AgriGreen */
+.workspace .hero.irr-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 28px 30px;
+  margin-bottom: 0;
+  background: #f4f4f0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.workspace .hero.irr-hero::before {
+  inset: 0 0 0 auto;
+  width: 42%;
+  height: 100%;
+  background:
+    linear-gradient(to right, #f4f4f0 0%, rgba(244, 244, 240, .82) 32%, rgba(244, 244, 240, .15) 75%, transparent 100%),
+    url('../stitch/assets/images/Irrigation%20goutte-%C3%A0-goutte%20dans%20un%20verger%20tunisien.png') center/cover no-repeat;
+  opacity: .92;
+}
+.workspace .hero.irr-hero > * {
+  position: relative;
+  max-width: 64%;
+}
+.irr-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.irr-hero-actions .primary-btn,
+.irr-hero-actions .outline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+}
+
+/* Alertes et notifications */
+.irr-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--line);
+}
+.irr-alert--error {
+  background: #fdf2f2;
+  border-color: #f3c6c6;
+  color: #9e1c1c;
+}
+.irr-alert--notice {
+  background: #ebf5ef;
+  border-color: #bfdccc;
+  color: #0f5132;
+}
+
+/* Cartes KPI principales */
+.irr-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.irr-kpi {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.irr-kpi:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(19, 51, 32, .08);
+}
+.irr-kpi-icon {
+  flex: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  background: #ebf0e9;
+  color: var(--green);
+}
+.irr-kpi-icon--gold {
+  background: #f5f0df;
+  color: var(--gold);
+}
+.irr-kpi-icon--forest {
+  background: #e7efe9;
+  color: var(--forest);
+}
+.irr-kpi-icon svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.irr-kpi-body {
+  min-width: 0;
+}
+.irr-kpi-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+.irr-kpi-value {
+  display: block;
+  font: 600 24px/1.18 var(--display);
+  color: var(--forest);
+  letter-spacing: -.02em;
+  overflow-wrap: anywhere;
+}
+.irr-kpi-sub {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* En-têtes de section */
+.workspace .sheet.irr-sheet {
+  padding: 24px 26px;
+  margin: 0;
+}
+.irr-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.irr-section-head h2 {
+  margin: 0;
+  font: 600 24px/1.2 var(--display);
+  color: var(--forest);
+}
+.irr-section-head p {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.irr-count-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #ebf0e9;
+  color: var(--forest);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Indicateurs de performance secondaires */
+.irr-perf-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.irr-perf-tile {
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+.irr-perf-tile span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+.irr-perf-tile strong {
+  display: block;
+  margin-top: 3px;
+  font: 600 20px/1.2 var(--display);
+  color: var(--forest);
+}
+.irr-perf-tile strong.is-warn {
+  color: var(--gold);
+}
+.irr-perf-tile strong.is-good {
+  color: var(--green);
+}
+
+/* Graphiques Statistiques */
+.irr-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 18px;
+}
+.irr-chart-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  padding: 18px 20px;
+}
+.irr-chart-card h3 {
+  margin: 0;
+  font: 600 18px/1.25 var(--display);
+  color: var(--forest);
+}
+.irr-chart-sub {
+  margin: 3px 0 16px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.irr-bars-monthly {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  align-items: end;
+  height: 170px;
+  padding: 16px 4px 0;
+  border-bottom: 1px solid var(--line);
+}
+.irr-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+}
+.irr-bar-val {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--forest);
+  margin-bottom: 5px;
+}
+.irr-bar-fill {
+  width: 100%;
+  max-width: 34px;
+  border-radius: 7px 7px 2px 2px;
+  background: linear-gradient(180deg, #00875b, var(--forest));
+  transition: opacity .2s ease;
+}
+.irr-bar-fill--empty {
+  background: #e9ece6;
+}
+.irr-bars-labels {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 7px;
+  text-align: center;
+}
+.irr-bars-labels span {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Donut par méthode */
+.irr-donut-wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.irr-donut-legend {
+  flex: 1;
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.irr-legend-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #e6eae2;
+}
+.irr-legend-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.irr-legend-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.irr-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: none;
+}
+.irr-legend-val {
+  color: var(--muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Barres horizontales par parcelle */
+.irr-parcel-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.irr-parcel-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 13.5px;
+}
+.irr-parcel-row-head strong {
+  color: var(--forest);
+}
+.irr-parcel-row-head span {
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.irr-progress-track {
+  height: 9px;
+  background: #efeeea;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 5px;
+}
+.irr-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--forest), var(--green));
+}
+
+/* Grille des 2 formulaires de création (Plan + Arrosage) */
+.irr-forms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.irr-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 14px;
+}
+.irr-form-grid .irr-span-2 {
+  grid-column: 1 / -1;
+}
+.irr-sheet .form-control {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0;
+}
+.irr-sheet .form-control > span {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--forest);
+}
+.irr-sheet .form-control input,
+.irr-sheet .form-control select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 11px;
+  border: 1px solid #cfd6cc;
+  border-radius: 9px;
+  background: #fcfcfa;
+  color: var(--ink);
+  font-size: 13.5px;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.irr-sheet .form-control input:focus,
+.irr-sheet .form-control select:focus {
+  border-color: var(--green);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(0, 108, 73, .12);
+  outline: none;
+}
+.irr-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* Badges de statut & suivi */
+.irr-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.irr-badge--active,
+.irr-badge--ok {
+  background: #e6f4ec;
+  color: #0b5d3f;
+}
+.irr-badge--inactive,
+.irr-badge--pending {
+  background: #efeeea;
+  color: #4b524d;
+}
+.irr-badge--due {
+  background: #f7f0d7;
+  color: #735c00;
+}
+.irr-badge--overdue {
+  background: #fce8e8;
+  color: #a91b1b;
+}
+
+/* Cartes Plans d'irrigation */
+.irr-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.irr-plan-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fcfcfa;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.irr-plan-card:hover {
+  border-color: #b7c8bc;
+  box-shadow: 0 8px 20px rgba(19, 51, 32, .06);
+}
+.irr-plan-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+.irr-plan-title {
+  margin: 0;
+  font: 600 18px/1.25 var(--display);
+  color: var(--forest);
+}
+.irr-plan-id {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 4px;
+}
+.irr-plan-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.irr-plan-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+  margin: 0;
+  padding: 12px 0;
+  border-block: 1px solid #e6eae2;
+}
+.irr-plan-facts dt {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.irr-plan-facts dd {
+  margin: 1px 0 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Barre de filtres */
+.irr-filter-bar {
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  margin-bottom: 18px;
+}
+.irr-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.irr-filter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e8e1;
+}
+.irr-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Liste Historique des arrosages */
+.irr-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.irr-history-item {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  padding: 14px 18px;
+}
+.irr-history-item[open] {
+  border-color: #9eb9a8;
+  background: #fcfcfa;
+}
+.irr-history-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  cursor: pointer;
+  list-style: none;
+}
+.irr-history-summary::-webkit-details-marker {
+  display: none;
+}
+.irr-history-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.irr-date-chip {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: #ebf0e9;
+  color: var(--forest);
+  font-size: 12.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.irr-history-title {
+  font-weight: 700;
+  color: var(--forest);
+}
+.irr-history-meta {
+  font-size: 13px;
+  color: var(--muted);
+}
+.irr-history-metrics {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.irr-water-pill {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: #e6f4ec;
+  color: var(--green);
+  font-weight: 700;
+  font-size: 13px;
+}
+.irr-edit-toggle {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--green);
+  cursor: pointer;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.irr-edit-toggle::-webkit-details-marker {
+  display: none;
+}
+.irr-edit-toggle:hover {
+  text-decoration: underline;
+}
+.irr-drawer-body {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #e6eae2;
+}
+.irr-drawer-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+.irr-empty {
+  text-align: center;
+  padding: 26px 16px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px dashed var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 1020px) {
+  .irr-kpi-grid,
+  .irr-perf-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .irr-forms-grid,
+  .irr-plans-grid,
+  .irr-charts-grid {
+    grid-template-columns: 1fr;
+  }
+  .irr-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .workspace .hero.irr-hero > * {
+    max-width: 100%;
+  }
+  .workspace .hero.irr-hero::before {
+    display: none;
+  }
+  .irr-kpi-grid,
+  .irr-perf-strip,
+  .irr-form-grid,
+  .irr-filter-grid {
+    grid-template-columns: 1fr;
+  }
+  .workspace .sheet.irr-sheet {
+    padding: 18px 16px;
+  }
+}

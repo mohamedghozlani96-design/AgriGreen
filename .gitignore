@@ -1,0 +1,22 @@
+# Environnement local / dépendances / secrets
+.env
+.env.*
+!.env.example
+/vendor/
+/node_modules/
+
+# Éditeurs et OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Fichiers temporaires, logs, rapports
+*.log
+*.tmp
+*.bak
+*.cache
+/coverage/
+/.phpunit.cache/

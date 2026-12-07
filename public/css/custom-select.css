@@ -1,0 +1,206 @@
+/* Listes déroulantes personnalisées AgriGreen — appliquées à l'ensemble du site sans modifier les autres éléments. */
+.ag-select {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+}
+.ag-select.is-open {
+  z-index: 65;
+}
+.ag-select-native {
+  position: absolute !important;
+  inset: 0 auto auto 0;
+  width: 1px !important;
+  height: 1px !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+.ag-select-trigger {
+  order: 1;
+  width: 100%;
+  min-height: 41px;
+  padding: 8px 12px 8px 13px;
+  border: 1px solid #cfd6cc;
+  border-radius: 10px;
+  background: #fcfcfa;
+  color: var(--ink, #142820);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .16s ease, background-color .16s ease, box-shadow .16s ease;
+}
+.ag-select-trigger:hover {
+  border-color: #7ca992;
+  background: #fff;
+}
+.ag-select.is-open .ag-select-trigger,
+.ag-select-trigger:focus-visible {
+  border-color: var(--green, #006c49);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(0, 108, 73, .13);
+  outline: none;
+}
+.ag-select-native[aria-invalid="true"] ~ .ag-select-trigger {
+  border-color: #b91c1c;
+  background: #fff8f8;
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, .1);
+}
+.ag-select-trigger.is-placeholder .ag-select-value {
+  color: var(--muted, #424843);
+  font-weight: 500;
+}
+.ag-select-value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ag-select-chevron {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  fill: none;
+  stroke: var(--green, #006c49);
+  stroke-width: 2.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform .18s ease;
+}
+.ag-select.is-open .ag-select-chevron {
+  transform: rotate(180deg);
+}
+.ag-select-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  min-width: 180px;
+  z-index: 70;
+  background: #fff;
+  border: 1px solid #cdd7cc;
+  border-radius: 12px;
+  box-shadow: 0 14px 32px rgba(19, 51, 32, .14), 0 2px 6px rgba(19, 51, 32, .06);
+  padding: 6px;
+  max-height: 248px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #b7c8bc transparent;
+}
+.ag-select-option {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--ink, #142820);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 9px 11px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color .14s ease, color .14s ease;
+}
+.ag-select-option + .ag-select-option {
+  margin-top: 2px;
+}
+.ag-select-option:hover {
+  background: #ebf0e9;
+  color: var(--forest, #133320);
+}
+.ag-select-option.is-placeholder-opt {
+  color: var(--muted, #424843);
+  font-style: italic;
+}
+.ag-select-option.is-selected {
+  background: #e6f4ec;
+  color: #0b5d3f;
+  font-weight: 700;
+}
+.ag-select-opt-text {
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+.ag-select-opt-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+}
+.ag-select-pill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+.ag-select-pill.is-active {
+  background: #dff2e7;
+  color: #0b5d3f;
+}
+.ag-select-pill.is-inactive {
+  background: #efeeea;
+  color: #5b625d;
+}
+.ag-select-check {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--green, #006c49);
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  transition: opacity .14s ease;
+}
+.ag-select-option.is-selected .ag-select-check {
+  opacity: 1;
+}
+.ag-select .validation-error {
+  order: 2;
+  margin-top: 4px;
+}
+
+/* Adaptation discrète dans les champs et filtres du module Parcelles & Cultures (.ma) */
+.ma-fields > label > .ag-select {
+  margin-top: 4px;
+}
+.ma-fields .ag-select-trigger {
+  min-height: 38px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border-color: #ceded2;
+  background: #fcfefb;
+  font-size: .81rem;
+  font-weight: 580;
+}
+.ma-filter .ag-select {
+  flex: 1;
+}
+.ma-filter .ag-select-trigger {
+  min-height: 36px;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none !important;
+  font-size: .8rem;
+  font-weight: 600;
+}
+.ma-filter .ag-select-menu {
+  left: -32px;
+  right: -10px;
+}

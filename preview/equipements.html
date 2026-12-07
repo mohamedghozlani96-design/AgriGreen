@@ -1,0 +1,197 @@
+﻿<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AgriGreen — Plateforme de gestion agricole durable en Tunisie">
+<title>Équipements agricoles — AgriGreen</title>
+<link rel="icon" href="../public/img/01_logo_agrigreen.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../public/css/agrigreen.css">
+</head><body>
+<div class="spinner-overlay" id="spinner">
+  <div style="text-align:center">
+    <img src="../public/img/01_logo_agrigreen.png" alt="AgriGreen" style="width:64px;height:64px;margin-bottom:16px;animation:float 2s ease-in-out infinite">
+    <div class="spinner-ring"></div>
+  </div>
+</div>
+<script>window.addEventListener('load',()=>{const s=document.getElementById('spinner');if(s){s.classList.add('hide');setTimeout(()=>s.remove(),600)}});</script>
+<header class="site-header">
+  <a class="brand" href="accueil.html" aria-label="AgriGreen - Accueil">
+    <img src="../public/img/01_logo_agrigreen.png" alt="Logo AgriGreen">
+    <span>
+      <span class="brand-title">Agri<span>Green</span></span>
+      <span class="brand-sub" style="display:block">Agriculture durable en Tunisie</span>
+    </span>
+  </a>
+  <button class="mobile-menu" type="button" aria-label="Afficher le menu">☰ Menu</button>
+  <nav class="top-nav" aria-label="Navigation principale">
+        <a class="" href="accueil.html">⌂ Accueil</a>
+        <a class="" href="parcelles.html">▦ Parcelles</a>
+        <a class="" href="irrigation.html">💧 Irrigation</a>
+        <a class="" href="residus.html">♻ Résidus</a>
+        <a class="" href="conseils.html">☘ Conseils</a>
+        <a class="active" href="equipements.html">⚙ Équipements</a>
+        <a class="" href="depenses.html">◉ Dépenses</a>
+      </nav>
+  <a class="login-pill" href="#" data-demo>♟ Se connecter</a>
+</header>
+ <div class="app-layout"><aside class="app-sidebar" aria-label="Navigation du module">
+<div class="sidebar-head"><span class="orb">🌱</span><strong>Équipements agricoles</strong></div>
+<nav class="side-nav">
+<a href="parcelles.html" class=""><span class="nav-icon">▦</span>Mes parcelles</a><a href="cultures.html" class=""><span class="nav-icon">☘</span>Mes cultures</a><a href="irrigation.html" class=""><span class="nav-icon">💧</span>Irrigation</a><a href="residus.html" class=""><span class="nav-icon">♻</span>Résidus agricoles</a><a href="conseils.html" class=""><span class="nav-icon">✿</span>Conseils écologiques</a><a href="equipements.html" class="active"><span class="nav-icon">⚙</span>Équipements</a><a href="depenses.html" class=""><span class="nav-icon">◉</span>Dépenses</a><a href="archives.html" class=""><span class="nav-icon">▣</span>Archives</a><a href="statistiques.html" class=""><span class="nav-icon">▥</span>Statistiques</a></nav></aside>
+<main class="app-main" id="contenu"><section class="hero" data-hero="equipements"><div class="eyebrow">Accueil › Équipements</div><h1>Équipements agricoles</h1><p>Gérez votre parc matériel, planifiez les révisions et suivez l'historique de maintenance.</p></section>
+
+<div class="kpi-grid">
+  <div class="kpi"><div class="kpi-icon">⚙</div><div><strong>3</strong><span>Équipements</span></div></div>
+  <div class="kpi"><div class="kpi-icon">✅</div><div><strong>2</strong><span>Opérationnels</span></div></div>
+  <div class="kpi"><div class="kpi-icon">🛠</div><div><strong>1</strong><span>Maintenance prévue</span></div></div>
+  <div class="kpi"><div class="kpi-icon">▤</div><div><strong>8</strong><span>Maintenances — démo</span></div></div>
+</div>
+
+<section class="sheet">
+  <div class="section-heading">
+    <div>
+      <h2 class="section-title">Parc matériel</h2>
+      <p class="subtitle">Inventaire des machines et équipements d'exploitation</p>
+    </div>
+    <button class="primary-btn" data-demo>＋ Ajouter un équipement</button>
+  </div>
+
+  <div class="table-scroll">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Aperçu</th>
+          <th>Équipement</th>
+          <th>Type</th>
+          <th>État</th>
+          <th>Dernière maintenance</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+                <tr>
+          <td style="width:65px">
+            <img src="../public/img/14_tracteur_agricole.png" alt="Tracteur agricole" style="width:48px;height:40px;object-fit:cover;border-radius:8px">
+          </td>
+          <td><strong>Tracteur agricole</strong></td>
+          <td><span class="muted-pill">Tracteur</span></td>
+          <td><span class="status ">Opérationnel</span></td>
+          <td>02/06/2024</td>
+          <td>
+            <div class="actions">
+              <button class="outline-btn" data-demo>Modifier</button>
+              <button class="ghost-btn" data-demo>Maintenance</button>
+              <button class="danger-btn" data-demo>Archiver</button>
+              <button class="danger-btn" data-delete="Tracteur agricole">Supprimer</button>
+            </div>
+          </td>
+        </tr>
+                <tr>
+          <td style="width:65px">
+            <img src="../public/img/03_eau.png" alt="Pompe d’irrigation" style="width:48px;height:40px;object-fit:cover;border-radius:8px">
+          </td>
+          <td><strong>Pompe d’irrigation</strong></td>
+          <td><span class="muted-pill">Irrigation</span></td>
+          <td><span class="status warning">Maintenance prévue</span></td>
+          <td>15/07/2024</td>
+          <td>
+            <div class="actions">
+              <button class="outline-btn" data-demo>Modifier</button>
+              <button class="ghost-btn" data-demo>Maintenance</button>
+              <button class="danger-btn" data-demo>Archiver</button>
+              <button class="danger-btn" data-delete="Pompe d’irrigation">Supprimer</button>
+            </div>
+          </td>
+        </tr>
+                <tr>
+          <td style="width:65px">
+            <img src="../public/img/06_tracteur.png" alt="Motoculteur" style="width:48px;height:40px;object-fit:cover;border-radius:8px">
+          </td>
+          <td><strong>Motoculteur</strong></td>
+          <td><span class="muted-pill">Outil</span></td>
+          <td><span class="status ">Opérationnel</span></td>
+          <td>18/05/2024</td>
+          <td>
+            <div class="actions">
+              <button class="outline-btn" data-demo>Modifier</button>
+              <button class="ghost-btn" data-demo>Maintenance</button>
+              <button class="danger-btn" data-demo>Archiver</button>
+              <button class="danger-btn" data-delete="Motoculteur">Supprimer</button>
+            </div>
+          </td>
+        </tr>
+              </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="two-grid">
+  <section class="sheet">
+    <h2 class="section-title">Enregistrer une maintenance</h2>
+    <p class="small text-secondary" style="margin-bottom:14px">Formulaire de suivi préventif et curatif.</p>
+    <form data-demo-form>
+      <div class="form-grid">
+        <div class="form-control">
+          <label>Équipement</label>
+          <select>
+            <option>Tracteur agricole</option>
+            <option>Pompe d'irrigation</option>
+            <option>Motoculteur</option>
+          </select>
+        </div>
+        <div class="form-control">
+          <label>Date</label>
+          <input type="date" required>
+        </div>
+        <div class="form-control">
+          <label>Coût (DT)</label>
+          <input type="number" step="0.01" min="0" placeholder="ex. 120.50">
+        </div>
+        <div class="form-control">
+          <label>Description des travaux</label>
+          <input required placeholder="Vidange, changement filtres...">
+        </div>
+      </div>
+      <div class="form-foot">
+        <button class="primary-btn">Enregistrer l'intervention</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="sheet">
+    <h2 class="section-title">Historique des interventions</h2>
+    <p class="small text-secondary" style="margin-bottom:14px">Dernières opérations consignées</p>
+    <div class="stack">
+      <div class="mini-item" style="display:flex;gap:12px;align-items:center">
+        <img src="../public/img/06_tracteur.png" alt="Tracteur" style="width:48px;height:48px;object-fit:cover;border-radius:10px">
+        <div>
+          <strong>Tracteur agricole : vidange et révision</strong>
+          <div class="fine">02/06/2024 · Coût : 180,00 DT · <span class="status">Effectué</span></div>
+        </div>
+      </div>
+      <div class="mini-item" style="display:flex;gap:12px;align-items:center">
+        <img src="../public/img/06_tracteur.png" alt="Motoculteur" style="width:48px;height:48px;object-fit:cover;border-radius:10px">
+        <div>
+          <strong>Motoculteur : entretien carburateur</strong>
+          <div class="fine">18/05/2024 · Coût : 65,00 DT · <span class="status">Effectué</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</main></div>
+<footer class="site-footer">
+  <div style="display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap">
+    <img src="../public/img/01_logo_agrigreen.png" alt="AgriGreen" style="width:24px;height:24px;opacity:.6">
+    <span>© 2026 AgriGreen — Prototype pédagogique Technologies Web 2A.</span>
+    <span style="color:#b0c5b8">·</span>
+    <span>Les données affichées sont des exemples.</span>
+    <a href="#">↑ Retour en haut</a>
+    <span style="color:#b0c5b8">·</span>
+    <a href="admin.html">Back Office (démo)</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Confirmation de suppression"><div class="modal"><h3 style="color:#b02020">⚠ Confirmer la suppression</h3><p>Supprimer définitivement « <strong id="modal-target">cet élément</strong> » ? Cette action ne pourra pas être annulée.</p><div class="modal-actions"><button class="ghost-btn" data-modal-close>Annuler</button><button class="danger-btn" id="modal-confirm">Supprimer</button></div></div></div>
+<script src="../public/js/app.js" defer></script>
+</body></html>
+

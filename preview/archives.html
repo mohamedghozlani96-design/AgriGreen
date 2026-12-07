@@ -1,0 +1,99 @@
+﻿<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AgriGreen — Plateforme de gestion agricole durable en Tunisie">
+<title>Archives — AgriGreen</title>
+<link rel="icon" href="../public/img/01_logo_agrigreen.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../public/css/agrigreen.css">
+</head><body>
+<div class="spinner-overlay" id="spinner">
+  <div style="text-align:center">
+    <img src="../public/img/01_logo_agrigreen.png" alt="AgriGreen" style="width:64px;height:64px;margin-bottom:16px;animation:float 2s ease-in-out infinite">
+    <div class="spinner-ring"></div>
+  </div>
+</div>
+<script>window.addEventListener('load',()=>{const s=document.getElementById('spinner');if(s){s.classList.add('hide');setTimeout(()=>s.remove(),600)}});</script>
+<header class="site-header">
+  <a class="brand" href="accueil.html" aria-label="AgriGreen - Accueil">
+    <img src="../public/img/01_logo_agrigreen.png" alt="Logo AgriGreen">
+    <span>
+      <span class="brand-title">Agri<span>Green</span></span>
+      <span class="brand-sub" style="display:block">Agriculture durable en Tunisie</span>
+    </span>
+  </a>
+  <button class="mobile-menu" type="button" aria-label="Afficher le menu">☰ Menu</button>
+  <nav class="top-nav" aria-label="Navigation principale">
+        <a class="" href="accueil.html">⌂ Accueil</a>
+        <a class="active" href="parcelles.html">▦ Parcelles</a>
+        <a class="" href="irrigation.html">💧 Irrigation</a>
+        <a class="" href="residus.html">♻ Résidus</a>
+        <a class="" href="conseils.html">☘ Conseils</a>
+        <a class="" href="equipements.html">⚙ Équipements</a>
+        <a class="" href="depenses.html">◉ Dépenses</a>
+      </nav>
+  <a class="login-pill" href="#" data-demo>♟ Se connecter</a>
+</header>
+ <div class="app-layout"><aside class="app-sidebar" aria-label="Navigation du module">
+<div class="sidebar-head"><span class="orb">🌱</span><strong>Parcelles et cultures</strong></div>
+<nav class="side-nav">
+<a href="parcelles.html" class=""><span class="nav-icon">▦</span>Mes parcelles</a><a href="cultures.html" class=""><span class="nav-icon">☘</span>Mes cultures</a><a href="irrigation.html" class=""><span class="nav-icon">💧</span>Irrigation</a><a href="residus.html" class=""><span class="nav-icon">♻</span>Résidus agricoles</a><a href="conseils.html" class=""><span class="nav-icon">✿</span>Conseils écologiques</a><a href="equipements.html" class=""><span class="nav-icon">⚙</span>Équipements</a><a href="depenses.html" class=""><span class="nav-icon">◉</span>Dépenses</a><a href="archives.html" class="active"><span class="nav-icon">▣</span>Archives</a><a href="statistiques.html" class=""><span class="nav-icon">▥</span>Statistiques</a></nav></aside>
+<main class="app-main" id="contenu"><section class="hero" data-hero="archives"><div class="eyebrow">Accueil › Parcelles et cultures › Archives</div><h1>Archives</h1><p>Consultez, restaurez ou supprimez définitivement vos parcelles et cultures archivées.</p></section>
+
+<div class="two-grid">
+  <section class="sheet">
+    <div class="section-heading">
+      <div>
+        <h2 class="section-title">Parcelles archivées</h2>
+        <p class="subtitle">Historique des terrains désactivés</p>
+      </div>
+    </div>
+    <div class="mini-item" style="display:flex;gap:14px;align-items:center">
+      <img src="../public/img/05_paysage_montagnes.png" alt="Parcelle Ancienne" style="width:68px;height:68px;object-fit:cover;border-radius:12px">
+      <div style="flex:1">
+        <strong>Parcelle Ancienne</strong>
+        <p class="small">Ariana · 2,00 ha · Sols argileux</p>
+        <div class="form-foot" style="margin-top:10px">
+          <button class="outline-btn" data-demo>Restaurer</button>
+          <button class="danger-btn" data-delete="Parcelle Ancienne">Supprimer définitivement</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <div class="section-heading">
+      <div>
+        <h2 class="section-title">Cultures archivées</h2>
+        <p class="subtitle">Campagnes et récoltes antérieures</p>
+      </div>
+    </div>
+    <div class="mini-item" style="display:flex;gap:14px;align-items:center">
+      <img src="../public/img/04_olivier.png" alt="Blé P001" style="width:68px;height:68px;object-fit:cover;border-radius:12px">
+      <div style="flex:1">
+        <strong>Blé — P001</strong>
+        <p class="small">1,00 ha · Campagne 2023 · Archivée le 10/09/2024</p>
+        <div class="form-foot" style="margin-top:10px">
+          <button class="outline-btn" data-demo>Restaurer</button>
+          <button class="danger-btn" data-delete="Blé P001">Supprimer définitivement</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</main></div>
+<footer class="site-footer">
+  <div style="display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap">
+    <img src="../public/img/01_logo_agrigreen.png" alt="AgriGreen" style="width:24px;height:24px;opacity:.6">
+    <span>© 2026 AgriGreen — Prototype pédagogique Technologies Web 2A.</span>
+    <span style="color:#b0c5b8">·</span>
+    <span>Les données affichées sont des exemples.</span>
+    <a href="#">↑ Retour en haut</a>
+    <span style="color:#b0c5b8">·</span>
+    <a href="admin.html">Back Office (démo)</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Confirmation de suppression"><div class="modal"><h3 style="color:#b02020">⚠ Confirmer la suppression</h3><p>Supprimer définitivement « <strong id="modal-target">cet élément</strong> » ? Cette action ne pourra pas être annulée.</p><div class="modal-actions"><button class="ghost-btn" data-modal-close>Annuler</button><button class="danger-btn" id="modal-confirm">Supprimer</button></div></div></div>
+<script src="../public/js/app.js" defer></script>
+</body></html>
+

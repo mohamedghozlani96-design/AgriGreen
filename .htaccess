@@ -1,0 +1,5 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:index\.php$|public/.*\.(?:css|js|png|svg|webp|jpe?g|woff2?|ico)$) - [END,NC]
+RewriteRule ^$ index.php [END]
+RewriteRule ^ - [R=404,L]

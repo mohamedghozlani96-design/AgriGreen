@@ -1,0 +1,1 @@
+<section class="sheet"><h1>Page introuvable</h1><a class="primary-btn" href="<?=route('accueil')?>">Retour à l’accueil</a></section>

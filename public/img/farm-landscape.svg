@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMid slice">
+ <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8ed6ff"/><stop offset="1" stop-color="#e7fbff"/></linearGradient><linearGradient id="soil" x2="0" y2="1"><stop stop-color="#b5df47"/><stop offset="1" stop-color="#2b7d31"/></linearGradient></defs>
+ <rect width="1440" height="320" fill="url(#sky)"/><circle cx="1130" cy="58" r="42" fill="#ffed93" opacity=".85"/>
+ <path d="M0 170 95 127 170 151 240 107 310 155 390 93 474 141 585 82 665 139 760 83 857 140 960 78 1030 129 1160 89 1250 142 1340 92 1440 130V260H0" fill="#a9d1d3"/>
+ <path d="M0 186 126 156 229 190 350 147 468 188 576 144 678 188 790 149 922 185 1023 151 1120 183 1240 155 1360 190 1440 169V320H0" fill="#579b74"/>
+ <path d="M0 207Q320 153 640 208T1440 208V320H0" fill="#407e3a"/>
+ <path d="M0 221Q700 170 1440 224V320H0" fill="url(#soil)"/>
+ <g stroke="#e3f68c" stroke-width="8" opacity=".9"><path d="M730 207 50 320"/><path d="M730 207 255 320"/><path d="M730 207 460 320"/><path d="M730 207 680 320"/><path d="M730 207 900 320"/><path d="M730 207 1110 320"/><path d="M730 207 1380 320"/></g>
+ <g stroke="#2a8b36" stroke-width="9" opacity=".95"><path d="M730 216 116 320"/><path d="M730 216 341 320"/><path d="M730 216 562 320"/><path d="M730 216 795 320"/><path d="M730 216 1000 320"/><path d="M730 216 1230 320"/></g>
+ <g transform="translate(1230 130)"><rect x="10" y="31" width="139" height="92" rx="11" fill="#f5f7e8"/><path d="M4 34Q80-38 155 34" fill="#f5f7e8"/><path d="M4 34Q80-38 155 34" stroke="#f7f4ee" stroke-width="4" fill="none"/><rect x="64" y="65" width="35" height="58" rx="16" fill="#2878b1"/><rect x="17" y="60" width="22" height="36" rx="10" fill="#5bbbe6"/></g>
+ <g fill="#1e6b3a"><circle cx="20" cy="160" r="55"/><circle cx="72" cy="151" r="48"/><circle cx="8" cy="105" r="33"/><rect x="40" y="152" width="16" height="97" rx="4" fill="#69461c"/></g>
+</svg>

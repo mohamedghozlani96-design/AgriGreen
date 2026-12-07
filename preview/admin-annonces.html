@@ -1,0 +1,114 @@
+﻿<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modération des annonces — AgriGreen Administration</title>
+<link rel="icon" href="../public/img/01_logo_agrigreen.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../public/css/agrigreen.css">
+</head><body class="back back-main">
+<header class="site-header">
+  <a class="brand" href="admin.html">
+    <img src="../public/img/01_logo_agrigreen.png" alt="Logo AgriGreen">
+    <span>
+      <span class="brand-title">Agri<span>Green</span></span>
+      <span class="brand-sub" style="display:block">Back Office · Administration</span>
+    </span>
+  </a>
+  <button class="mobile-menu" type="button">☰ Menu</button>
+  <nav class="top-nav open">
+    <a href="accueil.html">↗ Ouvrir le Front Office</a>
+    <a href="admin.html" class="active">Administration</a>
+  </nav>
+  <span class="muted-pill">Profil : Administrateur (démo)</span>
+</header>
+<div class="app-layout"><aside class="app-sidebar"><div class="sidebar-head"><span class="orb">⚙</span><strong>Administration</strong></div><nav class="side-nav">
+<a class="" href="admin.html"><span class="nav-icon">▥</span>Tableau de bord</a><a class="active" href="admin-annonces.html"><span class="nav-icon">♻</span>Modérer les annonces</a><a class="" href="admin-articles.html"><span class="nav-icon">✿</span>Gérer les articles</a><a class="" href="admin-categories.html"><span class="nav-icon">◉</span>Catégories de dépenses</a><div class="nav-section">Retour au site</div><a href="accueil.html"><span class="nav-icon">↗</span>Front Office</a>
+</nav></aside>
+<main class="app-main" id="contenu"><section class="hero" data-hero="residus">
+  <div class="eyebrow">Administration › Résidus</div>
+  <h1>Modération des annonces</h1>
+  <p>Contrôlez et modérez les publications de résidus agricoles des exploitants.</p>
+</section>
+
+<section class="sheet">
+  <div class="section-heading">
+    <div>
+      <h2 class="section-title">Annonces à modérer</h2>
+      <p class="subtitle">Validation de la conformité des offres de sous-produits organiques</p>
+    </div>
+    <input class="field-search" data-target="#admin-annonces-table" placeholder="Rechercher une annonce…">
+  </div>
+
+  <div class="table-scroll">
+    <table class="data-table" id="admin-annonces-table">
+      <thead>
+        <tr>
+          <th>Annonce</th>
+          <th>Origine</th>
+          <th>Quantité</th>
+          <th>Statut</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+                <tr>
+          <td>
+            <strong>Résidus de taille d’olivier</strong>
+            <div class="fine">Type : Feuilles et branches</div>
+          </td>
+          <td>📍 Ariana</td>
+          <td><strong>350 kg</strong></td>
+          <td>
+            <span class="status ">Publiée</span>
+          </td>
+          <td>
+            <div class="actions">
+              <button class="danger-btn" data-demo>Masquer</button>
+              <button class="outline-btn" data-demo>Rétablir</button>
+            </div>
+          </td>
+        </tr>
+                <tr>
+          <td>
+            <strong>Paille de blé disponible</strong>
+            <div class="fine">Type : Paille</div>
+          </td>
+          <td>📍 Bizerte</td>
+          <td><strong>800 kg</strong></td>
+          <td>
+            <span class="status warning">En attente</span>
+          </td>
+          <td>
+            <div class="actions">
+              <button class="danger-btn" data-demo>Masquer</button>
+              <button class="outline-btn" data-demo>Rétablir</button>
+            </div>
+          </td>
+        </tr>
+                <tr>
+          <td>
+            <strong>Résidus de tomates</strong>
+            <div class="fine">Type : Végétaux</div>
+          </td>
+          <td>📍 Manouba</td>
+          <td><strong>200 kg</strong></td>
+          <td>
+            <span class="status ">Publiée</span>
+          </td>
+          <td>
+            <div class="actions">
+              <button class="danger-btn" data-demo>Masquer</button>
+              <button class="outline-btn" data-demo>Rétablir</button>
+            </div>
+          </td>
+        </tr>
+              </tbody>
+    </table>
+  </div>
+</section>
+</main></div>
+<footer class="site-footer">AgriGreen Back Office — exemple d'interface. Prévoir authentification et contrôle des rôles avant toute mise en ligne.</footer><div class="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" role="dialog" aria-modal="true"><div class="modal"><h3>⚠ Confirmation</h3><p>Supprimer définitivement « <strong id="modal-target"></strong> » ?</p><div class="modal-actions"><button class="ghost-btn" data-modal-close>Annuler</button><button class="danger-btn" id="modal-confirm">Supprimer</button></div></div></div>
+<script src="../public/js/app.js" defer></script>
+</body></html>
+

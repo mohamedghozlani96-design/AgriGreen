@@ -1,0 +1,119 @@
+﻿<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AgriGreen — Plateforme de gestion agricole durable en Tunisie">
+<title>Statistiques — AgriGreen</title>
+<link rel="icon" href="../public/img/01_logo_agrigreen.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../public/css/agrigreen.css">
+</head><body>
+<div class="spinner-overlay" id="spinner">
+  <div style="text-align:center">
+    <img src="../public/img/01_logo_agrigreen.png" alt="AgriGreen" style="width:64px;height:64px;margin-bottom:16px;animation:float 2s ease-in-out infinite">
+    <div class="spinner-ring"></div>
+  </div>
+</div>
+<script>window.addEventListener('load',()=>{const s=document.getElementById('spinner');if(s){s.classList.add('hide');setTimeout(()=>s.remove(),600)}});</script>
+<header class="site-header">
+  <a class="brand" href="accueil.html" aria-label="AgriGreen - Accueil">
+    <img src="../public/img/01_logo_agrigreen.png" alt="Logo AgriGreen">
+    <span>
+      <span class="brand-title">Agri<span>Green</span></span>
+      <span class="brand-sub" style="display:block">Agriculture durable en Tunisie</span>
+    </span>
+  </a>
+  <button class="mobile-menu" type="button" aria-label="Afficher le menu">☰ Menu</button>
+  <nav class="top-nav" aria-label="Navigation principale">
+        <a class="" href="accueil.html">⌂ Accueil</a>
+        <a class="active" href="parcelles.html">▦ Parcelles</a>
+        <a class="" href="irrigation.html">💧 Irrigation</a>
+        <a class="" href="residus.html">♻ Résidus</a>
+        <a class="" href="conseils.html">☘ Conseils</a>
+        <a class="" href="equipements.html">⚙ Équipements</a>
+        <a class="" href="depenses.html">◉ Dépenses</a>
+      </nav>
+  <a class="login-pill" href="#" data-demo>♟ Se connecter</a>
+</header>
+ <div class="app-layout"><aside class="app-sidebar" aria-label="Navigation du module">
+<div class="sidebar-head"><span class="orb">🌱</span><strong>Parcelles et cultures</strong></div>
+<nav class="side-nav">
+<a href="parcelles.html" class=""><span class="nav-icon">▦</span>Mes parcelles</a><a href="cultures.html" class=""><span class="nav-icon">☘</span>Mes cultures</a><a href="irrigation.html" class=""><span class="nav-icon">💧</span>Irrigation</a><a href="residus.html" class=""><span class="nav-icon">♻</span>Résidus agricoles</a><a href="conseils.html" class=""><span class="nav-icon">✿</span>Conseils écologiques</a><a href="equipements.html" class=""><span class="nav-icon">⚙</span>Équipements</a><a href="depenses.html" class=""><span class="nav-icon">◉</span>Dépenses</a><a href="archives.html" class=""><span class="nav-icon">▣</span>Archives</a><a href="statistiques.html" class="active"><span class="nav-icon">▥</span>Statistiques</a></nav></aside>
+<main class="app-main" id="contenu"><section class="hero" data-hero="statistiques"><div class="eyebrow">Accueil › Parcelles › Statistiques</div><h1>Statistiques — Parcelles et cultures</h1><p>Visualisez les surfaces, l'état des parcelles, la répartition régionale et les tendances agro-écologiques.</p></section>
+
+<div class="kpi-grid">
+  <div class="kpi"><div class="kpi-icon">▦</div><div><strong>3</strong><span>Parcelles</span></div></div>
+  <div class="kpi"><div class="kpi-icon">◫</div><div><strong>8,50 ha</strong><span>Surface totale</span></div></div>
+  <div class="kpi"><div class="kpi-icon">🌱</div><div><strong>5</strong><span>Cultures</span></div></div>
+  <div class="kpi"><div class="kpi-icon">↗</div><div><strong>2</strong><span>Parcelles en production</span></div></div>
+</div>
+
+<div class="two-grid">
+  <section class="sheet">
+    <h2 class="section-title">Évolution de la surface cultivée</h2>
+    <p class="subtitle" style="margin-bottom:12px">Progression mensuelle des emblavements (en hectares)</p>
+    <div class="chartbars">
+      <span style="--h:40%"><small>Jan</small></span>
+      <span style="--h:48%"><small>Fév</small></span>
+      <span style="--h:57%"><small>Mar</small></span>
+      <span style="--h:65%"><small>Avr</small></span>
+      <span style="--h:78%"><small>Mai</small></span>
+      <span style="--h:92%"><small>Jun</small></span>
+    </div>
+    <p class="fine" style="margin-top:14px">Données fictives à titre d'illustration.</p>
+  </section>
+
+  <section class="sheet">
+    <h2 class="section-title">Statut des parcelles</h2>
+    <p class="subtitle" style="margin-bottom:12px">Répartition de l'exploitation</p>
+    <div class="donut"></div>
+    <div style="display:flex;justify-content:center;gap:16px;margin-top:14px;flex-wrap:wrap">
+      <span style="font-size:12px;font-weight:700;color:#28734b">● Production (67%)</span>
+      <span style="font-size:12px;font-weight:700;color:#b37d10">● Préparation (33%)</span>
+      <span style="font-size:12px;font-weight:700;color:#298ca6">● Jachère (0%)</span>
+    </div>
+  </section>
+</div>
+
+<section class="sheet" style="margin-top:18px">
+  <div class="section-heading">
+    <div>
+      <h2 class="section-title">Répartition géographique des exploitations</h2>
+      <p class="subtitle">Implantation des parcelles actives sur le territoire tunisien</p>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center" class="two-grid">
+    <div style="display:flex;justify-content:center;align-items:center;padding:12px">
+      <img src="../public/img/15_carte_tunisie.png" alt="Carte de Tunisie" style="max-height:240px;object-fit:contain;filter:drop-shadow(0 4px 12px rgba(0,0,0,.08))">
+    </div>
+    <div class="stack">
+      <div class="mini-item" style="display:flex;justify-content:space-between;align-items:center">
+        <div><strong>Gouvernorat de l'Ariana</strong><div class="fine">Parcelle El Oliviers · P001</div></div>
+        <span class="status">3,00 ha</span>
+      </div>
+      <div class="mini-item" style="display:flex;justify-content:space-between;align-items:center">
+        <div><strong>Gouvernorat de la Manouba</strong><div class="fine">Parcelle Les Tomates · P002</div></div>
+        <span class="status">2,50 ha</span>
+      </div>
+      <div class="mini-item" style="display:flex;justify-content:space-between;align-items:center">
+        <div><strong>Gouvernorat de Bizerte</strong><div class="fine">Parcelle El Blé · P003</div></div>
+        <span class="status warning">3,00 ha</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main></div>
+<footer class="site-footer">
+  <div style="display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap">
+    <img src="../public/img/01_logo_agrigreen.png" alt="AgriGreen" style="width:24px;height:24px;opacity:.6">
+    <span>© 2026 AgriGreen — Prototype pédagogique Technologies Web 2A.</span>
+    <span style="color:#b0c5b8">·</span>
+    <span>Les données affichées sont des exemples.</span>
+    <a href="#">↑ Retour en haut</a>
+    <span style="color:#b0c5b8">·</span>
+    <a href="admin.html">Back Office (démo)</a>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Confirmation de suppression"><div class="modal"><h3 style="color:#b02020">⚠ Confirmer la suppression</h3><p>Supprimer définitivement « <strong id="modal-target">cet élément</strong> » ? Cette action ne pourra pas être annulée.</p><div class="modal-actions"><button class="ghost-btn" data-modal-close>Annuler</button><button class="danger-btn" id="modal-confirm">Supprimer</button></div></div></div>
+<script src="../public/js/app.js" defer></script>
+</body></html>
+

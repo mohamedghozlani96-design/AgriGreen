@@ -1,0 +1,4 @@
+/* Retour du contrôle de saisie JS : la sécurité reste vérifiée dans les contrôleurs PHP. */
+.validation-error { display:block; color:#a92727; font-size:.8rem; line-height:1.35; margin-top:4px; }
+.validation-error:empty { display:none; }
+[aria-invalid="true"] { outline:2px solid #b52222; outline-offset:1px; }

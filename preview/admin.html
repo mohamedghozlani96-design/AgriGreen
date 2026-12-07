@@ -1,0 +1,76 @@
+﻿<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tableau de bord administrateur — AgriGreen Administration</title>
+<link rel="icon" href="../public/img/01_logo_agrigreen.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../public/css/agrigreen.css">
+</head><body class="back back-main">
+<header class="site-header">
+  <a class="brand" href="admin.html">
+    <img src="../public/img/01_logo_agrigreen.png" alt="Logo AgriGreen">
+    <span>
+      <span class="brand-title">Agri<span>Green</span></span>
+      <span class="brand-sub" style="display:block">Back Office · Administration</span>
+    </span>
+  </a>
+  <button class="mobile-menu" type="button">☰ Menu</button>
+  <nav class="top-nav open">
+    <a href="accueil.html">↗ Ouvrir le Front Office</a>
+    <a href="admin.html" class="active">Administration</a>
+  </nav>
+  <span class="muted-pill">Profil : Administrateur (démo)</span>
+</header>
+<div class="app-layout"><aside class="app-sidebar"><div class="sidebar-head"><span class="orb">⚙</span><strong>Administration</strong></div><nav class="side-nav">
+<a class="active" href="admin.html"><span class="nav-icon">▥</span>Tableau de bord</a><a class="" href="admin-annonces.html"><span class="nav-icon">♻</span>Modérer les annonces</a><a class="" href="admin-articles.html"><span class="nav-icon">✿</span>Gérer les articles</a><a class="" href="admin-categories.html"><span class="nav-icon">◉</span>Catégories de dépenses</a><div class="nav-section">Retour au site</div><a href="accueil.html"><span class="nav-icon">↗</span>Front Office</a>
+</nav></aside>
+<main class="app-main" id="contenu"><section class="hero" data-hero="admin">
+  <div class="eyebrow">Administration › Vue d’ensemble</div>
+  <h1>Back Office — AgriGreen</h1>
+  <p>Supervision globale : modération des annonces de résidus, gestion des articles de sensibilisation et contrôle des catégories de dépenses.</p>
+</section>
+
+<div class="kpi-grid">
+  <div class="kpi"><div class="kpi-icon">♻</div><div><strong>3</strong><span>Annonces — démo</span></div></div>
+  <div class="kpi"><div class="kpi-icon">✿</div><div><strong>3</strong><span>Articles publiés</span></div></div>
+  <div class="kpi"><div class="kpi-icon">◉</div><div><strong>4</strong><span>Catégories</span></div></div>
+  <div class="kpi"><div class="kpi-icon">⚠</div><div><strong>1</strong><span>En attente modération</span></div></div>
+</div>
+
+<div class="three-grid">
+  <a class="mini-item" href="admin-annonces.html">
+    <div class="card-thumb-wrap"><img class="card-thumb" src="../public/img/09_residus_agricoles.png" alt="Modération des annonces"></div>
+    <span class="mini-icon">♻</span>
+    <h3>Modération des annonces</h3>
+    <p>Examiner, valider, masquer ou rétablir les annonces de résidus agricoles publiées par les exploitants.</p>
+    <span class="fine" style="display:block;margin-top:12px;color:#1a8c43;font-weight:800">Accéder à la modération →</span>
+  </a>
+  <a class="mini-item" href="admin-articles.html">
+    <div class="card-thumb-wrap"><img class="card-thumb" src="../public/img/10_conseils_ecologiques.png" alt="Articles écologiques"></div>
+    <span class="mini-icon">✿</span>
+    <h3>Articles écologiques</h3>
+    <p>Créer, éditer, publier ou archiver des fiches pratiques d'agro-écologie et d'irrigation raisonnée.</p>
+    <span class="fine" style="display:block;margin-top:12px;color:#1a8c43;font-weight:800">Gérer les articles →</span>
+  </a>
+  <a class="mini-item" href="admin-categories.html">
+    <div class="card-thumb-wrap"><img class="card-thumb" src="../public/img/07_monnaie.png" alt="Catégories de dépenses"></div>
+    <span class="mini-icon">◉</span>
+    <h3>Catégories de dépenses</h3>
+    <p>Configurer et mettre à jour la nomenclature comptable mise à disposition des exploitants.</p>
+    <span class="fine" style="display:block;margin-top:12px;color:#1a8c43;font-weight:800">Gérer les catégories →</span>
+  </a>
+</div>
+
+<div class="notice" style="margin-top:24px;display:flex;align-items:center;gap:12px">
+  <span style="font-size:22px">🔒</span>
+  <div>
+    <strong>Espace d'administration sécurisé</strong>
+    <p class="fine" style="margin:2px 0 0">Les données agricoles privées des exploitants ne sont pas accessibles dans cette interface de démonstration.</p>
+  </div>
+</div>
+</main></div>
+<footer class="site-footer">AgriGreen Back Office — exemple d'interface. Prévoir authentification et contrôle des rôles avant toute mise en ligne.</footer><div class="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" role="dialog" aria-modal="true"><div class="modal"><h3>⚠ Confirmation</h3><p>Supprimer définitivement « <strong id="modal-target"></strong> » ?</p><div class="modal-actions"><button class="ghost-btn" data-modal-close>Annuler</button><button class="danger-btn" id="modal-confirm">Supprimer</button></div></div></div>
+<script src="../public/js/app.js" defer></script>
+</body></html>
+
